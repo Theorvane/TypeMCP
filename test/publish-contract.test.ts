@@ -24,7 +24,7 @@ describe("single npm package publish contract", () => {
 			type: "git",
 			url: "git+https://github.com/Theorvane/type-mcp.git",
 		});
-		expect(manifest.homepage).toBe("https://typemcp.theorvane.tech");
+		expect(manifest.homepage).toBe("https://typemcp.theorvane.dev");
 		expect(manifest.bugs?.url).toBe(
 			"https://github.com/Theorvane/type-mcp/issues",
 		);
